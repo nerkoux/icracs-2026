@@ -138,7 +138,7 @@ const importantDates = [
   },
   {
     event: "Conference Dates",
-    date: "August 27-28, 2027",
+    date: "April 23-24, 2027",
     status: "conference"
   }
 ];
