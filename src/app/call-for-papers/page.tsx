@@ -105,34 +105,34 @@ const reviewProcess = [
 const importantDates = [
   {
     event: "Paper Submission Deadline",
-    date: "April 30, 2027",
+    date: "January 31, 2027",
     status: "deadline",
     isClosed: false
   },
   {
     event: "Notification of Acceptance",
-    date: "June 30, 2027",
+    date: "March 15, 2027",
     status: "notification",
     isClosed: false
   },
   {
     event: "Camera-Ready Submission",
-    date: "July 30, 2027",
-    originalDate: "July 30, 2027",
-    extendedDate: "July 30, 2027",
+    date: "March 31, 2027",
+    originalDate: "March 31, 2027",
+    extendedDate: "March 31, 2027",
     status: "camera-ready",
-    isExtended: true,
+    isExtended: false,
     isClosed: false
   },
   {
     event: "Early Bird Registration",
-    date: "July 15, 2027",
+    date: "February 15, 2027",
     status: "registration",
     isClosed: false
   },
   {
     event: "Registration with Late Fee",
-    date: "August 20, 2027",
+    date: "March 25, 2027",
     status: "regular",
     isClosed: false
   },
